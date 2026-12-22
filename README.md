@@ -10,7 +10,7 @@ Completion of one of the technical bounties worth $1000+ qualifies you for a fin
 
 - [x] [Run `abc` on different modules in parallel](yosys/abc-module-parallelism.md) (implemented by [akashlevy](https://github.com/akashlevy))
 - [x] [Arithmetic optimization pass](yosys/arith-opt-pass.md) (implemented by [tondapusili](https://github.com/tondapusili))
-- [x] [Make `timeest` pass work for combinational logic](yosys/timeest-comb.md) ($1000, claimed by [povik](https://github.com/povik), being reviewed/validated)
+- [x] [Make `timeest` pass work for combinational logic](yosys/timeest-comb.md) ($1000, claimed by [povik](https://github.com/povik), to be paid out)
 
 ## ABC (0 open)
 
@@ -115,6 +115,6 @@ Compare: https://github.com/parallaxsw/OpenSTA/compare/master...Silimate:OpenSTA
 | [nataliakokoromyti](https://github.com/nataliakokoromyti) | $0                | $0                 | $2700        | $2700        |
 | [vs34](https://github.com/vs34)                           | $0                | $0                 | $1800        | $1800        |
 | [AdvaySingh1](https://github.com/AdvaySingh1)             | $0                | $0                 | $1000        | $1000        |
-| [povik](https://github.com/povik)                         | $1000             | $0                 | $0           | $1000        |
+| [povik](https://github.com/povik)                         | $0                | $1000              | $0           | $1000        |
 | [dhvll](https://github.com/dhvll)                         | $450              | $0                 | $0           | $450         |
 | [markram1729](https://github.com/markram1729)             | $100              | $0                 | $0           | $100         |
