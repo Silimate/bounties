@@ -116,5 +116,3 @@ Compare: https://github.com/parallaxsw/OpenSTA/compare/master...Silimate:OpenSTA
 | [vs34](https://github.com/vs34)                           | $0                | $0                 | $1800        | $1800        |
 | [AdvaySingh1](https://github.com/AdvaySingh1)             | $0                | $0                 | $1000        | $1000        |
 | [povik](https://github.com/povik)                         | $0                | $1000              | $0           | $1000        |
-| [dhvll](https://github.com/dhvll)                         | $450              | $0                 | $0           | $450         |
-| [markram1729](https://github.com/markram1729)             | $100              | $0                 | $0           | $100         |
