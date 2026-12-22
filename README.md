@@ -6,36 +6,6 @@ This is a list of open-source bounties that would be useful to Silimate. Please 
 
 Completion of one of the technical bounties worth $1000+ qualifies you for a final-round interview with Silimate, if you'd like to apply for any full-time/intern position with us.
 
-## Yosys (0 open)
-
-- [x] [Run `abc` on different modules in parallel](yosys/abc-module-parallelism.md) (implemented by [akashlevy](https://github.com/akashlevy))
-- [x] [Arithmetic optimization pass](yosys/arith-opt-pass.md) (implemented by [tondapusili](https://github.com/tondapusili))
-
-## ABC (0 open)
-
-- [x] [Retain original node associations while running optimization commands](abc/node-associations.md) (implemented by [AdvaySingh1](https://github.com/AdvaySingh1))
-
-## OpenSTA (0 open)
-
-- [x] [Prune CCS information from Liberty files to load them faster](opensta/liberty-ccs-pruning.md) ($1000, claimed by [vs34](https://github.com/vs34))
-- [x] [Support for fast object collections](opensta/fast-collections.md): see https://www.intel.com/content/www/us/en/docs/programmable/683243/21-3/collection-commands.html (being implemented by [donn](https://github.com/donn))
-- [x] [Support for hierarchical object search with slashes](opensta/hier-obj-search.md) ($1000, claimed by [AdvaySingh1](https://github.com/AdvaySingh1))
-
-## GTKWave (0 open)
-
-- [x] [Support for Broadway backend instead of X11/XQuartz](gtkwave/broadway-backend.md) ($1000, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
-- [x] [Support for Waveform Control Protocol (WCP)](gtkwave/wcp.md) ($1000, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
-
-## Nuitka (0 open)
-
-- [x] Caching of Python -> C sources ($1000-3000, implemented by [akashlevy](https://github.com/akashlevy))
-
-## SV Tests (0 open)
-
-- [x] Add [chimera](https://github.com/Silimate/chimera) tests to [sv-tests](https://github.com/chipsalliance/sv-tests) ($250, claimed by [vs34](https://github.com/vs34))
-- [x] Add [verismith](https://github.com/Silimate/verismith) tests to [sv-tests](https://github.com/chipsalliance/sv-tests) ($250, claimed by [vs34](https://github.com/vs34))
-- [x] Add [vloghammer](https://github.com/Silimate/vloghammer) tests to [sv-tests](https://github.com/chipsalliance/sv-tests) ($250, claimed by [vs34](https://github.com/vs34))
-
 ## Open-source Liaison
 
 We regularly upstream our features/bugfixes to keep our changes in sync and get feedback from maintainers.
@@ -106,6 +76,36 @@ Compare: https://github.com/parallaxsw/OpenSTA/compare/master...Silimate:OpenSTA
 - [x] FEATURE: Strip escaped bus ($100, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
 - [x] FEATURE: Report power as JSON ($100, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
 - [x] FEATURE: Support for Liberty generated clocks, see https://github.com/Silimate/OpenSTA/pull/28, https://github.com/Silimate/OpenSTA/pull/30, https://github.com/Silimate/OpenSTA/pull/34, https://github.com/Silimate/OpenSTA/pull/36 ($100, claimed by [markram1729](https://github.com/markram1729), not merged)
+
+## Yosys (0 open)
+
+- [x] [Run `abc` on different modules in parallel](yosys/abc-module-parallelism.md) (implemented by [akashlevy](https://github.com/akashlevy))
+- [x] [Arithmetic optimization pass](yosys/arith-opt-pass.md) (implemented by [tondapusili](https://github.com/tondapusili))
+
+## ABC (0 open)
+
+- [x] [Retain original node associations while running optimization commands](abc/node-associations.md) (implemented by [AdvaySingh1](https://github.com/AdvaySingh1))
+
+## OpenSTA (0 open)
+
+- [x] [Prune CCS information from Liberty files to load them faster](opensta/liberty-ccs-pruning.md) ($1000, claimed by [vs34](https://github.com/vs34))
+- [x] [Support for fast object collections](opensta/fast-collections.md): see https://www.intel.com/content/www/us/en/docs/programmable/683243/21-3/collection-commands.html (being implemented by [donn](https://github.com/donn))
+- [x] [Support for hierarchical object search with slashes](opensta/hier-obj-search.md) ($1000, claimed by [AdvaySingh1](https://github.com/AdvaySingh1))
+
+## GTKWave (0 open)
+
+- [x] [Support for Broadway backend instead of X11/XQuartz](gtkwave/broadway-backend.md) ($1000, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
+- [x] [Support for Waveform Control Protocol (WCP)](gtkwave/wcp.md) ($1000, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
+
+## Nuitka (0 open)
+
+- [x] Caching of Python -> C sources ($1000-3000, implemented by [akashlevy](https://github.com/akashlevy))
+
+## SV Tests (0 open)
+
+- [x] Add [chimera](https://github.com/Silimate/chimera) tests to [sv-tests](https://github.com/chipsalliance/sv-tests) ($250, claimed by [vs34](https://github.com/vs34))
+- [x] Add [verismith](https://github.com/Silimate/verismith) tests to [sv-tests](https://github.com/chipsalliance/sv-tests) ($250, claimed by [vs34](https://github.com/vs34))
+- [x] Add [vloghammer](https://github.com/Silimate/vloghammer) tests to [sv-tests](https://github.com/chipsalliance/sv-tests) ($250, claimed by [vs34](https://github.com/vs34))
 
 ## Balances/Leaderboard
 
