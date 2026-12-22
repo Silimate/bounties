@@ -26,6 +26,14 @@ Fork: https://github.com/Silimate/yosys
 
 Compare: https://github.com/YosysHQ/yosys/compare/main...Silimate:yosys:main
 
+- [ ] BUGFIX: `.gz` output over 4 KiB is corrupt ($50, [details](yosys/upstream-bugs/README.md))
+- [ ] BUGFIX: `cmp2softlogic` with the constant on the left ($50, [details](yosys/upstream-bugs/README.md))
+- [ ] BUGFIX: `sdc` crash and port/pin name matching ($50, [details](yosys/upstream-bugs/README.md))
+- [ ] BUGFIX: `sim` support for `$fa` and 4-input gates ($50, [details](yosys/upstream-bugs/README.md))
+- [ ] BUGFIX: `sim` timestamps past 2^31 ($50, [details](yosys/upstream-bugs/README.md))
+- [ ] BUGFIX: `stat -hierarchy` blackbox area ($50, [details](yosys/upstream-bugs/README.md))
+- [ ] BUGFIX: `opt_balance_tree` deletes named wires ($50, [details](yosys/upstream-bugs/README.md))
+- [ ] BUGFIX: `submod` port ranges ($50, [details](yosys/upstream-bugs/README.md))
 - [x] BUGFIX: `undef ID` ($50, claimed by [vs34](https://github.com/vs34))
 - [x] BUGFIX: Verific `run-test.sh` ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
 - [x] BUGFIX: `#include <unistd.h>` in `linux_perf.cc` ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
@@ -54,14 +62,6 @@ Compare: https://github.com/YosysHQ/yosys/compare/main...Silimate:yosys:main
 - [x] FEATURE: `lut2bmux` ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
 - [x] FEATURE: `opt_balance_tree` ($100, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
 - [x] FEATURE: Verific mixed SV-VHDL support ($100, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
-- [ ] BUGFIX: `.gz` output over 4 KiB is corrupt ($50, [details](yosys/upstream-bugs/README.md))
-- [ ] BUGFIX: `cmp2softlogic` with the constant on the left ($50, [details](yosys/upstream-bugs/README.md))
-- [ ] BUGFIX: `sdc` crash and port/pin name matching ($50, [details](yosys/upstream-bugs/README.md))
-- [ ] BUGFIX: `sim` support for `$fa` and 4-input gates ($50, [details](yosys/upstream-bugs/README.md))
-- [ ] BUGFIX: `sim` timestamps past 2^31 ($50, [details](yosys/upstream-bugs/README.md))
-- [ ] BUGFIX: `stat -hierarchy` blackbox area ($50, [details](yosys/upstream-bugs/README.md))
-- [ ] BUGFIX: `opt_balance_tree` deletes named wires ($50, [details](yosys/upstream-bugs/README.md))
-- [ ] BUGFIX: `submod` port ranges ($50, [details](yosys/upstream-bugs/README.md))
 
 ### OpenSTA (0 open)
 
