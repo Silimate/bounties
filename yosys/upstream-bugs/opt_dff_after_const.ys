@@ -1,0 +1,34 @@
+# k is stuck at 0 after reset, so a and b always match and opt_dff should merge them
+read_verilog -sv <<EOT
+module test_case (
+	input wire clk,
+	input wire rst,
+	input wire [1:0] d,
+	output wire o1,
+	output wire o2,
+	output wire o3
+);
+	reg k, a, b;
+	always @(posedge clk or posedge rst)
+		if (rst) begin
+			k <= 1'b0;
+			a <= 1'b0;
+			b <= 1'b0;
+		end else begin
+			k <= k & d[0];
+			a <= d[1] | k;
+			b <= d[1];
+		end
+	assign o1 = a;
+	assign o2 = b;
+	assign o3 = k;
+endmodule
+EOT
+
+hierarchy -top test_case
+prep
+techmap
+
+opt_dff -sat
+opt_clean -purge
+select -assert-count 1 t:$_DFF_PP0_
