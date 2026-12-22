@@ -1,0 +1,7 @@
+read_verilog <<EOT
+module top(output [5999:0] y); assign y = 6000'b0; endmodule
+EOT
+write_rtlil gzip_over_4k.il.gz
+design -reset
+read_rtlil gzip_over_4k.il.gz
+select -assert-count 1 w:y

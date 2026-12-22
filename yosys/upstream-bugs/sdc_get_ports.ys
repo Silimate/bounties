@@ -1,0 +1,6 @@
+logger -werror "No matches in design"
+read_verilog <<EOT
+module top(input a, output y); assign y = a; endmodule
+EOT
+hierarchy -top top
+sdc sdc_get_ports.sdc

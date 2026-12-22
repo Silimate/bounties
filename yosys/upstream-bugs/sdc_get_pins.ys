@@ -1,0 +1,7 @@
+logger -werror "No matches in design"
+read_verilog <<EOT
+(* blackbox *) module BUFX(input A, output Y); endmodule
+module top(input a, output y); BUFX u1(.A(a), .Y(y)); endmodule
+EOT
+hierarchy -top top
+sdc sdc_get_pins.sdc

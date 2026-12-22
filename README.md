@@ -1,6 +1,6 @@
 # Bounties
 
-UPDATE: Pretty much all bounties are complete for now. Come back later, we may have more!
+UPDATE: There are eight new bounties for [fixing Yosys bugs upstream](yosys/upstream-bugs/README.md).
 
 This is a list of open-source bounties that would be useful to Silimate. Please contact akash at silimate dot com or create an issue in this repo if you are interested in one of these, to align on success criteria and implementation strategy.
 
@@ -24,8 +24,8 @@ Completion of one of the technical bounties worth $1000+ qualifies you for a fin
 
 ## GTKWave (0 open)
 
-- [x] [Support for Broadway backend instead of X11/XQuartz](gtkwave/broadway-backend.md) ($1000, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti), being reviewed/validated)
-- [x] [Support for Waveform Control Protocol (WCP)](gtkwave/wcp.md) ($1000, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti), being reviewed/validated)
+- [x] [Support for Broadway backend instead of X11/XQuartz](gtkwave/broadway-backend.md) ($1000, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
+- [x] [Support for Waveform Control Protocol (WCP)](gtkwave/wcp.md) ($1000, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
 
 ## Nuitka (0 open)
 
@@ -47,7 +47,9 @@ However, we currently have a large number of changes in our forks that we would 
 
 If you try to upstream one of these but it gets rejected, please contact us anyways. We may still pay out a partial bounty as a thank you (at our discretion).
 
-### Yosys (2 open)
+**AI POLICY:** YosysHQ [doesn't accept LLM-written code, comments or commit messages](https://blog.yosyshq.com/p/interim-yosyshq-llm-policy/), and our fork contains AI-written code. Write Yosys PRs yourself, and ask us before you copy anything from the fork. We won't pay for PRs that break this rule.
+
+### Yosys (8 open)
 
 Upstream: https://github.com/YosysHQ/yosys
 
@@ -56,18 +58,18 @@ Fork: https://github.com/Silimate/yosys
 Compare: https://github.com/YosysHQ/yosys/compare/main...Silimate:yosys:main
 
 - [x] BUGFIX: `undef ID` ($50, claimed by [vs34](https://github.com/vs34))
-- [x] BUGFIX: Verific `run-test.sh` ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti), to be paid out)
-- [x] BUGFIX: `#include <unistd.h>` in `linux_perf.cc` ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti), to be paid out)
-- [x] SMALLFIX: `ice40_wrapcarry` attribute abort fix for src attribute ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti), to be paid out)
-- [x] FEATURE: abc module-level parallelism ($100, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti), in review upstream)
-- [x] FEATURE: `splitlarge` ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti), in review upstream)
-- [x] FEATURE: `breaksop` ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti), in review upstream)
-- [x] FEATURE: `abc -word` ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti), in review upstream)
-- [x] FEATURE: `breakreduce` ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti), in review upstream)
-- [x] FEATURE: `wreduce` traversal ($100, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti), in review upstream)
-- [x] FEATURE: `design.run_pass` ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti), to be paid out)
-- [x] FEATURE: `equiv -nocells` ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti), in review upstream)
-- [x] FEATURE: RTLIL dumping/hashing ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti), in review upstream)
+- [x] BUGFIX: Verific `run-test.sh` ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
+- [x] BUGFIX: `#include <unistd.h>` in `linux_perf.cc` ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
+- [x] SMALLFIX: `ice40_wrapcarry` attribute abort fix for src attribute ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
+- [x] FEATURE: abc module-level parallelism ($100, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
+- [x] FEATURE: `splitlarge` ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
+- [x] FEATURE: `breaksop` ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
+- [x] FEATURE: `abc -word` ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
+- [x] FEATURE: `breakreduce` ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
+- [x] FEATURE: `wreduce` traversal ($100, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
+- [x] FEATURE: `design.run_pass` ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
+- [x] FEATURE: `equiv -nocells` ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
+- [x] FEATURE: RTLIL dumping/hashing ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
 - [x] FEATURE: Verilog backend split long lines ($50, claimed by [dhvll](https://github.com/dhvll), in review upstream)
 - [x] FEATURE: `verific -optimization` ($50, claimed by [dhvll](https://github.com/dhvll), in review upstream)
 - [x] FEATURE: `verific -no_split_complex_ports` ($50, claimed by [dhvll](https://github.com/dhvll), in review upstream)
@@ -77,14 +79,20 @@ Compare: https://github.com/YosysHQ/yosys/compare/main...Silimate:yosys:main
 - [x] FEATURE: `verific -set_relaxed_file_libext_modes` ($50, claimed by [dhvll](https://github.com/dhvll), in review upstream)
 - [x] FEATURE: `verific -ignore_module` ($50, claimed by [dhvll](https://github.com/dhvll), in review upstream)
 - [x] FEATURE: `verific -set_vhdl_default_library_path` ($50, claimed by [dhvll](https://github.com/dhvll), in review upstream)
-- [x] FEATURE: `splitnets -ports_only -top_only` ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti), rejected upstream, will still pay out)
-- [x] FEATURE: `debugon` ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti), to be paid out)
-- [x] FEATURE: `lut2mux -word` ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti), to be paid out)
-- [x] FEATURE: `lut2bmux` ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti), to be paid out)
-- [x] FEATURE: `opt_balance_tree` ($100, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti), to be paid out)
-- [x] FEATURE: Verific mixed SV-VHDL support ($100, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti), to be paid out)
-- [ ] BIG FEATURE: `src` attribute propagation across passes ($200)
-- [ ] BIG FEATURE: New naming scheme with `NEW_ID2` etc., most likely will want to feature gate this with defines for backwards compatibility ($300)
+- [x] FEATURE: `splitnets -ports_only -top_only` ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti), rejected upstream)
+- [x] FEATURE: `debugon` ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
+- [x] FEATURE: `lut2mux -word` ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
+- [x] FEATURE: `lut2bmux` ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
+- [x] FEATURE: `opt_balance_tree` ($100, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
+- [x] FEATURE: Verific mixed SV-VHDL support ($100, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
+- [ ] BUGFIX: `.gz` output over 4 KiB is corrupt ($50, [details](yosys/upstream-bugs/README.md))
+- [ ] BUGFIX: `cmp2softlogic` with the constant on the left ($50, [details](yosys/upstream-bugs/README.md))
+- [ ] BUGFIX: `sdc` crash and port/pin name matching ($50, [details](yosys/upstream-bugs/README.md))
+- [ ] BUGFIX: `sim` support for `$fa` and 4-input gates ($50, [details](yosys/upstream-bugs/README.md))
+- [ ] BUGFIX: `sim` timestamps past 2^31 ($50, [details](yosys/upstream-bugs/README.md))
+- [ ] BUGFIX: `stat -hierarchy` blackbox area ($50, [details](yosys/upstream-bugs/README.md))
+- [ ] BUGFIX: `opt_balance_tree` deletes named wires ($50, [details](yosys/upstream-bugs/README.md))
+- [ ] BUGFIX: `submod` port ranges ($50, [details](yosys/upstream-bugs/README.md))
 
 ### OpenSTA (0 open)
 
@@ -94,17 +102,17 @@ Fork: https://github.com/Silimate/OpenSTA
 
 Compare: https://github.com/parallaxsw/OpenSTA/compare/master...Silimate:OpenSTA:main
 
-- [x] FEATURE: Input/output internal power ($100, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti), in review upstream)
-- [x] FEATURE: Reporting: deduplicate by word ($100, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti), in review upstream)
-- [x] FEATURE: Strip escaped bus ($100, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti), in review upstream)
-- [x] FEATURE: Report power as JSON ($100, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti), to be paid out)
+- [x] FEATURE: Input/output internal power ($100, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
+- [x] FEATURE: Reporting: deduplicate by word ($100, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
+- [x] FEATURE: Strip escaped bus ($100, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
+- [x] FEATURE: Report power as JSON ($100, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
 - [x] FEATURE: Support for Liberty generated clocks, see https://github.com/Silimate/OpenSTA/pull/28, https://github.com/Silimate/OpenSTA/pull/30, https://github.com/Silimate/OpenSTA/pull/34, https://github.com/Silimate/OpenSTA/pull/36 ($100, claimed by [markram1729](https://github.com/markram1729), in review upstream)
 
 ## Balances/Leaderboard
 
 | Username                                                  | In Review Balance | To Be Paid Balance | Paid Balance | Total Bounty |
 |-----------------------------------------------------------|-------------------|--------------------|--------------|--------------|
-| [nataliakokoromyti](https://github.com/nataliakokoromyti) | $2750             | $700               | $0           | $3450        |
+| [nataliakokoromyti](https://github.com/nataliakokoromyti) | $0                | $0                 | $2700        | $2700        |
 | [vs34](https://github.com/vs34)                           | $0                | $750               | $1050        | $1800        |
 | [AdvaySingh1](https://github.com/AdvaySingh1)             | $0                | $0                 | $1000        | $1000        |
 | [povik](https://github.com/povik)                         | $1000             | $0                 | $0           | $1000        |

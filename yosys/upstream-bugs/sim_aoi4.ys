@@ -1,0 +1,14 @@
+logger -werror "Unsupported evaluable cell type"
+read_rtlil <<EOT
+module \top
+  wire output 1 \y
+  cell $_AOI4_ \u
+    connect \A 1'1
+    connect \B 1'1
+    connect \C 1'0
+    connect \D 1'0
+    connect \Y \y
+  end
+end
+EOT
+sim -n 1 top

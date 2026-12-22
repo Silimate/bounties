@@ -1,0 +1,15 @@
+read_rtlil <<EOT
+module \top
+  wire output 1 \x
+  wire output 2 \y
+  cell $fa \u
+    parameter \WIDTH 1
+    connect \A 1'1
+    connect \B 1'1
+    connect \C 1'0
+    connect \X \x
+    connect \Y \y
+  end
+end
+EOT
+sim -n 1 top

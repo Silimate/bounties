@@ -1,0 +1,9 @@
+read_verilog <<EOT
+module top(input [3:0] u, output [3:0] y);
+  assign y[0] = u < 4'd5;
+  assign y[1] = u <= 4'd5;
+  assign y[2] = u > 4'd5;
+  assign y[3] = u >= 4'd5;
+endmodule
+EOT
+equiv_opt -assert techmap -map +/cmp2softlogic.v

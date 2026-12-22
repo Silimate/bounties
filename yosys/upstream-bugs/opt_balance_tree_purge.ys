@@ -1,0 +1,11 @@
+read_verilog <<EOT
+module top(input [7:0] a, b, c, d, output [7:0] y);
+  wire [7:0] dbg = a;
+  assign y = a + b + c + d;
+endmodule
+EOT
+proc
+clean
+select -assert-count 1 w:dbg
+opt_balance_tree
+select -assert-count 1 w:dbg

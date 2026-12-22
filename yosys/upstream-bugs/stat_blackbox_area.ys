@@ -1,0 +1,19 @@
+read_liberty -lib <<EOT
+library(l) {
+  cell(BUFX) {
+    area : 2.5;
+    pin(A) { direction : input; }
+    pin(Y) { direction : output; function : "A"; }
+  }
+}
+EOT
+read_verilog <<EOT
+module top(input a, output y);
+  wire t;
+  BUFX u0(.A(a), .Y(t));
+  BUFX u1(.A(t), .Y(y));
+endmodule
+EOT
+hierarchy -top top
+logger -expect log "Chip area for .*top.*: 5.0" 1
+stat -top top -hierarchy
