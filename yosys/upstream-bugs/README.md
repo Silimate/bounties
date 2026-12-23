@@ -63,7 +63,7 @@ The fix is merged into YosysHQ/yosys. Bug fixes need a test that fails without t
 
 - **Reproduce:** `submod_upto.sh`
 - **What happens:** a `[0:3]` port becomes `[3:0]` in the new submodule. The bits still connect correctly.
-- **Where to look:** `passes/hierarchy/submod.cc`, which doesn't copy a wire's `upto`
+- **Where to look:** `passes/hierarchy/submod.cc`, which doesn't copy a wire's `upto`. The fix should ensure `new_wire->upto = wire->upto;` is called when creating ports in the submodule.
 
 ### 9. `splitnets` orders its wires differently from run to run ($50)
 

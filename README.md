@@ -33,7 +33,7 @@ Compare: https://github.com/YosysHQ/yosys/compare/main...Silimate:yosys:main
 - [ ] BUGFIX: `sim` timestamps past 2^31 ($50, [details](yosys/upstream-bugs/README.md))
 - [ ] BUGFIX: `stat -hierarchy` blackbox area ($50, [details](yosys/upstream-bugs/README.md))
 - [ ] BUGFIX: `opt_balance_tree` deletes named wires ($50, [details](yosys/upstream-bugs/README.md))
-- [ ] BUGFIX: `submod` port ranges ($50, [details](yosys/upstream-bugs/README.md))
+- [ ] BUGFIX: `submod` port ranges ($50, claimed by [hoangnamtaichua-prog](https://github.com/hoangnamtaichua-prog), [details](yosys/upstream-bugs/README.md))
 - [ ] BUGFIX: `splitnets` wire order changes from run to run ($50, [details](yosys/upstream-bugs/README.md))
 - [ ] BUGFIX: `opt_dff -sat` misses flops it could merge ($50, [details](yosys/upstream-bugs/README.md))
 - [ ] SPEEDUP: `setundef -undriven` and `submod` on designs with many modules ($50, [details](yosys/upstream-bugs/README.md))
