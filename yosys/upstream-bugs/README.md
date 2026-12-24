@@ -19,6 +19,7 @@ The fix is merged into YosysHQ/yosys. Bug fixes need a test that fails without t
 
 ### 1. `.gz` output over 4 KiB is corrupt ($50)
 
+- **Claimed by:** [sushishinichi1](https://github.com/sushishinichi1)
 - **Reproduce:** `gzip_over_4k.ys`, `aiger2_gz.sh`
 - **What happens:** the first 4095 bytes of the output are wrong. Reading the file back gives a parser error, an assert or a crash, and it varies by run.
 - **Where to look:** `gzip_ostream::obuf` in `kernel/gzip.cc` and `kernel/gzip.h`. Check `write_aiger2` too: it seeks back in its output, so it may need its own fix.
@@ -31,18 +32,21 @@ The fix is merged into YosysHQ/yosys. Bug fixes need a test that fails without t
 
 ### 3. `sdc` crashes, and doesn't match port or pin names ($50)
 
+- **Claimed by:** [Ayush0612005](https://github.com/Ayush0612005), [in review upstream](https://github.com/YosysHQ/yosys/pull/6717)
 - **Reproduce:** `sdc_no_calls.ys`, `sdc_get_ports.ys`, `sdc_get_pins.ys`, `sdc_port_list.ys`
 - **What happens:** an SDC file with no SDC commands crashes Yosys. `get_ports a` and `get_pins u1/A` match nothing, and `get_ports {a b}` looks for one port called "a b". The existing `tests/sdc/alu_sub.ys` passes while printing 49 "No matches in design" warnings.
 - **Where to look:** `passes/cmds/sdc/sdc.cc`
 
 ### 4. `sim` can't evaluate `$fa` or 4-input gates ($50)
 
+- **Claimed by:** [sushishinichi1](https://github.com/sushishinichi1)
 - **Reproduce:** `sim_fa.ys`, `sim_aoi4.ys`
 - **What happens:** `$fa` hits an assert. `$_AOI4_` and `$_OAI4_` print a warning and their outputs stay at x.
 - **Start from:** [`sim-fa-and-4-input-gates`](https://github.com/akashlevy/yosys/tree/sim-fa-and-4-input-gates). The fix works but has no test.
 
 ### 5. `sim` writes negative timestamps in long runs ($50)
 
+- **Claimed by:** [Ayush0612005](https://github.com/Ayush0612005), [in review upstream](https://github.com/YosysHQ/yosys/pull/6712)
 - **Reproduce:** `sim_timestamp.sh`
 - **What happens:** times past 2^31 ticks wrap, for example 3 ms at 1 ps resolution.
 - **Where to look:** `register_output_step` and its callers in `passes/sat/sim.cc`. The clocked and witness runs compute times in `int` too.
@@ -61,6 +65,7 @@ The fix is merged into YosysHQ/yosys. Bug fixes need a test that fails without t
 
 ### 8. `submod` reverses the range of `[0:3]` ports ($50)
 
+- **Claimed by:** [Ayush0612005](https://github.com/Ayush0612005), [in review upstream](https://github.com/YosysHQ/yosys/pull/6716)
 - **Reproduce:** `submod_upto.sh`
 - **What happens:** a `[0:3]` port becomes `[3:0]` in the new submodule. The bits still connect correctly.
 - **Where to look:** `passes/hierarchy/submod.cc`, which doesn't copy a wire's `upto`
@@ -79,12 +84,14 @@ The fix is merged into YosysHQ/yosys. Bug fixes need a test that fails without t
 
 ### 11. `setundef -undriven` and `submod` are slow on designs with many modules ($50)
 
+- **Claimed by:** [dhvll](https://github.com/dhvll)
 - **Reproduce:** `many_modules.sh`
 - **What happens:** time grows with the square of the number of modules. On 4000 tiny modules, each pass takes about 7 seconds, and nearly all of it is avoidable.
 - **Where to look:** `passes/cmds/setundef.cc` and `passes/hierarchy/submod.cc`. Both build a table of every cell type in the design again for each module.
 
 ### 12. `ModWalker` makes `opt_dff -sat` and other passes slow on designs with many modules ($50)
 
+- **Claimed by:** [dhvll](https://github.com/dhvll)
 - **Reproduce:** `many_modules.sh`, the `opt_dff -sat` line
 - **What happens:** the same problem as bug 11, in code that several passes share. `opt_dff -sat` takes about 1.9 seconds on 2000 tiny modules, and nearly all of it is avoidable.
 - **Where to look:** the `ModWalker` constructor in `kernel/modtools.h`
@@ -97,6 +104,7 @@ The fix is merged into YosysHQ/yosys. Bug fixes need a test that fails without t
 
 ### 14. CMake: the `sanitize` preset loses its flags, and zlib's include path is missing ($50)
 
+- **Claimed by:** [iveteamorim](https://github.com/iveteamorim)
 - **Reproduce the first:** run `cmake --preset sanitize -DCMAKE_EXPORT_COMPILE_COMMANDS=ON` and look for `-O1` in `build-san/compile_commands.json`. It isn't there.
 - **Reproduce the second:** build with a zlib that is outside the compiler's default include path.
 - **What happens:** the preset sets its flags for the wrong build type, so sanitizer builds aren't optimized and lack frame pointers. Five files include `zlib.h` but aren't given its path: `kernel/fstdata.cc`, `stat.cc`, `sim.cc`, `clockgate.cc` and `dfflibmap.cc`.
