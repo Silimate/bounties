@@ -18,7 +18,7 @@ If you try to upstream one of these but it gets rejected, please contact us anyw
 
 **AI POLICY:** YosysHQ [doesn't accept LLM-written code, comments or commit messages](https://blog.yosyshq.com/p/interim-yosyshq-llm-policy/), and our fork contains AI-written code. Write Yosys PRs yourself, and ask us before you copy anything from the fork. We won't pay for PRs that break this rule.
 
-### Yosys (14 open)
+### Yosys (6 open)
 
 Upstream: https://github.com/YosysHQ/yosys
 
@@ -26,20 +26,20 @@ Fork: https://github.com/Silimate/yosys
 
 Compare: https://github.com/YosysHQ/yosys/compare/main...Silimate:yosys:main
 
-- [ ] BUGFIX: `.gz` output over 4 KiB is corrupt ($50, [details](yosys/upstream-bugs/README.md))
 - [ ] BUGFIX: `cmp2softlogic` with the constant on the left ($50, [details](yosys/upstream-bugs/README.md))
-- [ ] BUGFIX: `sdc` crash and port/pin name matching ($50, [details](yosys/upstream-bugs/README.md))
-- [ ] BUGFIX: `sim` support for `$fa` and 4-input gates ($50, [details](yosys/upstream-bugs/README.md))
-- [ ] BUGFIX: `sim` timestamps past 2^31 ($50, [details](yosys/upstream-bugs/README.md))
 - [ ] BUGFIX: `stat -hierarchy` blackbox area ($50, [details](yosys/upstream-bugs/README.md))
 - [ ] BUGFIX: `opt_balance_tree` deletes named wires ($50, [details](yosys/upstream-bugs/README.md))
-- [ ] BUGFIX: `submod` port ranges ($50, [details](yosys/upstream-bugs/README.md))
 - [ ] BUGFIX: `splitnets` wire order changes from run to run ($50, [details](yosys/upstream-bugs/README.md))
 - [ ] BUGFIX: `opt_dff -sat` misses flops it could merge ($50, [details](yosys/upstream-bugs/README.md))
-- [ ] SPEEDUP: `setundef -undriven` and `submod` on designs with many modules ($50, [details](yosys/upstream-bugs/README.md))
-- [ ] SPEEDUP: `ModWalker` on designs with many modules ($50, [details](yosys/upstream-bugs/README.md))
 - [ ] SPEEDUP: `opt_clean` checks the whole design ($50, [details](yosys/upstream-bugs/README.md))
-- [ ] BUGFIX: CMake `sanitize` preset flags and zlib include path ($50, [details](yosys/upstream-bugs/README.md))
+- [x] BUGFIX: `.gz` output over 4 KiB is corrupt ($50, claimed by [sushishinichi1](https://github.com/sushishinichi1), [details](yosys/upstream-bugs/README.md))
+- [x] BUGFIX: `sdc` crash and port/pin name matching ($50, claimed by [Ayush0612005](https://github.com/Ayush0612005), in review upstream, [details](yosys/upstream-bugs/README.md))
+- [x] BUGFIX: `sim` support for `$fa` and 4-input gates ($50, claimed by [sushishinichi1](https://github.com/sushishinichi1), [details](yosys/upstream-bugs/README.md))
+- [x] BUGFIX: `sim` timestamps past 2^31 ($50, claimed by [Ayush0612005](https://github.com/Ayush0612005), in review upstream, [details](yosys/upstream-bugs/README.md))
+- [x] BUGFIX: `submod` port ranges ($50, claimed by [Ayush0612005](https://github.com/Ayush0612005), in review upstream, [details](yosys/upstream-bugs/README.md))
+- [x] SPEEDUP: `setundef -undriven` and `submod` on designs with many modules ($50, claimed by [dhvll](https://github.com/dhvll), [details](yosys/upstream-bugs/README.md))
+- [x] SPEEDUP: `ModWalker` on designs with many modules ($50, claimed by [dhvll](https://github.com/dhvll), [details](yosys/upstream-bugs/README.md))
+- [x] BUGFIX: CMake `sanitize` preset flags and zlib include path ($50, claimed by [iveteamorim](https://github.com/iveteamorim), [details](yosys/upstream-bugs/README.md))
 - [x] BUGFIX: `undef ID` ($50, claimed by [vs34](https://github.com/vs34))
 - [x] BUGFIX: Verific `run-test.sh` ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
 - [x] BUGFIX: `#include <unistd.h>` in `linux_perf.cc` ($50, claimed by [nataliakokoromyti](https://github.com/nataliakokoromyti))
